@@ -1,0 +1,1 @@
+• Elaboración y verificación de formato de requisitos legales y reglamentarios pertinentes al objeto de proyecto.
