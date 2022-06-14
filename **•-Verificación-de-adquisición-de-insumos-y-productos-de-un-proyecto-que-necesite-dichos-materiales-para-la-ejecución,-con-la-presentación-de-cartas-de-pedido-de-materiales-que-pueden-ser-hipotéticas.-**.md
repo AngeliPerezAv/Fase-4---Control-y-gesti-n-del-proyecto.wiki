@@ -1,0 +1,1 @@
+**• Verificación de adquisición de insumos y productos de un proyecto que necesite dichos materiales para la ejecución, con la presentación de cartas de pedido de materiales que pueden ser hipotéticas. **
