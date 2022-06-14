@@ -1,0 +1,1 @@
+• Verificación del cumplimiento del cronograma establecido y elaboración del informe final de las actividades asignadas por el tutor.
